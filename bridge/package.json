@@ -1,0 +1,16 @@
+{
+  "name": "pvrd-pi-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Zero-dependency HTTP+SSE bridge translating the pvrd pi_agent module API into the pi RPC protocol (pi --mode rpc).",
+  "type": "module",
+  "engines": {
+    "node": ">=22.19"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test/bridge_test.mjs",
+    "test:capabilities": "node test/capabilities_check.mjs",
+    "spike": "node spike/rpc_spike.mjs"
+  }
+}

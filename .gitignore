@@ -1,0 +1,6 @@
+# Test transcripts (evidence is re-runnable via `npm test`)
+**/test/out/
+**/spike/out/
+bridge/*/out/
+__pycache__/
+*/__pycache__
